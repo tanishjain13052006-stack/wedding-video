@@ -1,0 +1,48 @@
+html,body{
+  margin:0;
+  padding:0;
+  height:100%;
+  overflow-x:hidden;
+  scroll-snap-type:y mandatory;
+  font-family:sans-serif;
+}
+
+video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-1;
+}
+
+.section{
+  height:100vh;
+  scroll-snap-align:start;
+  position:relative;
+}
+
+#overlay{
+  position:fixed;
+  inset:0;
+  background:black;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:10;
+}
+
+.tap-text{
+  color:white;
+  font-size:22px;
+  text-align:center;
+}
+
+canvas{
+  position:absolute;
+  top:45%;
+  left:10%;
+  width:80%;
+  height:30%;
+  touch-action:none;
+}
